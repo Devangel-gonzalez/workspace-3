@@ -1,0 +1,48 @@
+--- a/handlers.py
++++ b/handlers.py
+@@ -42,7 +42,7 @@
+             node.instance = session.repository.rdp.resolve(node.data)
+             if node is None \
+                     or (node.state == UP and not node.instance):
+-                if remove_nodes:
++                if remove_nodes and live_sync.is_host():
+                     try:
+                         porcelain.rm(session.repository,
+                                      node.uuid,
+@@ -317,10 +317,11 @@
+                 else:
+                     continue
+             elif isinstance(update.id, bpy.types.Scene):
+-                scene = bpy.data.scenes.get(update.id.name)
+-                scn_uuid = porcelain.add(session.repository, scene)
+-                porcelain.commit(session.repository, scn_uuid)
+-                porcelain.push(session.repository, 'origin', scn_uuid)
++                if host_peer:
++                    scene = bpy.data.scenes.get(update.id.name)
++                    scn_uuid = porcelain.add(session.repository, scene)
++                    porcelain.commit(session.repository, scn_uuid)
++                    porcelain.push(session.repository, 'origin', scn_uuid)
+ 
+         scene_graph_changed = [
+             u for u in reversed(dependency_updates)
+@@ -330,7 +331,8 @@
+         if scene_graph_changed:
+             porcelain.purge_orphan_nodes(session.repository)
+ 
+-        update_external_dependencies()
++        if host_peer:
++            update_external_dependencies()
+ 
+ 
+ @persistent
+--- a/timers.py
++++ b/timers.py
+@@ -249,7 +249,7 @@
+             # if an annotation exist and is tracked
+             if annotation_gp and annotation_gp.uuid:
+                 registered_gp = session.repository.graph.get(annotation_gp.uuid)
+-                if is_annotating(bpy.context):
++                if is_annotating(bpy.context) and live_sync.is_host():
+                     # try to get the right on it
+                     if registered_gp.owner == RP_COMMON:
+                         self._annotating = True

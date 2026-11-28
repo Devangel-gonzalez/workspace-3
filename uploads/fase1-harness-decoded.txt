@@ -1,0 +1,464 @@
+blender.exe : Traceback (most recent call last):
+En línea: 1 Carácter: 1
++ & "C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" --bac ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\modules\addon_utils.py", line 543, in enable
+    mod.register()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\israe\AppData\Roaming\Blender Foundation\Blender\5.2\scripts\addons\DeepBump-7\__init__.py", line 
+479, in register
+    import_module(module_name=dependency.module, global_name=dependency.name)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\israe\AppData\Roaming\Blender Foundation\Blender\5.2\scripts\addons\DeepBump-7\__init__.py", line 53, 
+in import_module
+    globals()[global_name] = importlib.import_module(module_name)
+                             ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Program Files\Blender Foundation\Blender 5.2\5.2\python\Lib\importlib\__init__.py", line 88, in 
+import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1395, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1023, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\israe\AppData\Roaming\Blender 
+Foundation\Blender\5.2\scripts\addons\DeepBump-7\onnxruntime\__init__.py", line 55, in <module>
+    raise import_capi_exception
+  File "C:\Users\israe\AppData\Roaming\Blender 
+Foundation\Blender\5.2\scripts\addons\DeepBump-7\onnxruntime\__init__.py", line 23, in <module>
+    from onnxruntime.capi._pybind_state import (
+    ...<22 lines>...
+    )
+  File "C:\Users\israe\AppData\Roaming\Blender 
+Foundation\Blender\5.2\scripts\addons\DeepBump-7\onnxruntime\capi\_pybind_state.py", line 33, in <module>
+    from .onnxruntime_pybind11_state import *  # noqa
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ImportError: DLL load failed while importing onnxruntime_pybind11_state: No se puede encontrar el m├│dulo especificado.
+Traceback (most recent call last):
+  File "C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\modules\addon_utils.py", line 543, in enable
+    mod.register()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\israe\AppData\Roaming\Blender 
+Foundation\Blender\5.2\scripts\addons\VRM_Addon_for_Blender-release\__init__.py", line 52, in register
+    from . import registration
+  File "C:\Users\israe\AppData\Roaming\Blender 
+Foundation\Blender\5.2\scripts\addons\VRM_Addon_for_Blender-release\registration.py", line 29, in <module>
+    from .common import preferences, shader
+  File "C:\Users\israe\AppData\Roaming\Blender 
+Foundation\Blender\5.2\scripts\addons\VRM_Addon_for_Blender-release\common\shader.py", line 8, in <module>
+    from bpy.types import (
+    ...<77 lines>...
+    )
+ImportError: cannot import name 'ShaderNodeTexPointDensity' from 'bpy.types' (unknown location)
+Requirement already satisfied: httpx==0.24.0 in C:\Users\israe\AppData\Roaming\Python\Python313\site-packages (0.24.0)
+Requirement already satisfied: certifi in C:\Program Files\Blender Foundation\Blender 5.2\5.2\python\Lib\site-packages (from httpx==0.24.0) (2025.4.26)
+Requirement already satisfied: httpcore<0.18.0,>=0.15.0 in C:\Users\israe\AppData\Roaming\Python\Python313\site-packages (from httpx==0.24.0) (0.17.3)
+Requirement already satisfied: idna in C:\Program Files\Blender Foundation\Blender 5.2\5.2\python\Lib\site-packages (from httpx==0.24.0) (3.10)
+Requirement already satisfied: sniffio in C:\Users\israe\AppData\Roaming\Python\Python313\site-packages (from httpx==0.24.0) (1.3.1)
+Requirement already satisfied: h11<0.15,>=0.13 in C:\Users\israe\AppData\Roaming\Python\Python313\site-packages (from httpcore<0.18.0,>=0.15.0->httpx==0.24.0) (0.14.0)
+Requirement already satisfied: anyio<5.0,>=3.0 in C:\Users\israe\AppData\Roaming\Python\Python313\site-packages (from httpcore<0.18.0,>=0.15.0->httpx==0.24.0) (4.13.0)
+
+[notice] A new release of pip is available: 26.0.1 -> 26.3
+[notice] To update, run: C:\Program Files\Blender Foundation\Blender 5.2\5.2\python\bin\python.exe -m pip install 
+--upgrade pip
+C:\Users\israe\AppData\Local\Temp\mu_livesync_cz_87rfp\multi_user\preferences.py:34: SyntaxWarning: invalid escape 
+sequence '\.'
+  IP_REGEX = 
+re.compile("^(([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])\.){3}([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])$")
+C:\Users\israe\AppData\Local\Temp\mu_livesync_cz_87rfp\multi_user\preferences.py:35: SyntaxWarning: invalid escape 
+sequence '\-'
+  HOSTNAME_REGEX = re.compile("^(([a-zA-Z0-9]|[a-zA-Z0-9][a-zA-Z0-9\-]*[a-zA-Z0-9])\.)*([A-Za-z0-9]|[A-Za-z0-9][A-Za-z0
+-9\-]*[A-Za-z0-9])$")
+01:58:55 CLIENT ERROR    Failed to create default cache directory ({e})
+C:\Users\israe\AppData\Local\Temp\mu_livesync_cz_87rfp\multi_user\bl_types\bl_material.py:43: SyntaxWarning: invalid 
+escape sequence '\['
+  NODE_SOCKET_INDEX = re.compile("\[(\d*)\]")
+Add-on not loaded: "real_snow", cause: No module named 'real_snow'
+Reloading external rigs...
+Reloading external metarigs...
+Add-on not loaded: "add_curve_extra_objects", cause: No module named 'add_curve_extra_objects'
+Add-on not loaded: "curve_tools", cause: No module named 'curve_tools'
+Add-on not loaded: "sun_position", cause: No module named 'sun_position'
+Add-on not loaded: "lighting_dynamic_sky", cause: No module named 'lighting_dynamic_sky'
+Add-on not loaded: "object_boolean_tools", cause: No module named 'object_boolean_tools'
+Add-on not loaded: "add_mesh_extra_objects", cause: No module named 'add_mesh_extra_objects'
+Add-on not loaded: "add_mesh_geodesic_domes", cause: No module named 'add_mesh_geodesic_domes'
+Add-on not loaded: "mesh_bsurfaces", cause: No module named 'mesh_bsurfaces'
+Add-on not loaded: "mesh_looptools", cause: No module named 'mesh_looptools'
+Add-on not loaded: "add_curve_sapling", cause: No module named 'add_curve_sapling'
+Add-on not loaded: "object_scatter", cause: No module named 'object_scatter'
+Exception in module register(): C:\Users\israe\AppData\Roaming\Blender Foundation\Blender\5.2\scripts\addons\DeepBump-7\__init__.py
+Add-on not loaded: "object_carver", cause: No module named 'object_carver'
+Exception in module register(): C:\Users\israe\AppData\Roaming\Blender Foundation\Blender\5.2\scripts\addons\VRM_Addon_for_Blender-release\__init__.py
+Installing python modules on:  nt Windows 10  in  C:\Users\israe\AppData\Roaming\Python\Python313\site-packages  Python exe:  C:\Program Files\Blender Foundation\Blender 5.2\5.2\python\bin\python.exe
+pip imported from  C:\Program Files\Blender Foundation\Blender 5.2\5.2\python\Lib\site-packages\pip\__init__.py
+Checking python package httpx installation...
+pip imported from  C:\Program Files\Blender Foundation\Blender 5.2\5.2\python\Lib\site-packages\pip\__init__.py
+No module named 'httpx'
+Chat Companion Registered.
+
+Wiggle Bones registered
+Staged package at C:\Users\israe\AppData\Local\Temp\mu_livesync_cz_87rfp
+register_class(...):
+Info: Registering operator class: 'SessionJoinOperator', bl_idname 'wm.session_join' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'SessionHostOperator', bl_idname 'wm.session_host' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'SessionStopOperator', bl_idname 'wm.session_quit' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'SessionPropertyRemoveOperator', bl_idname 'wm.session_datablock_ignore' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'SessionSnapUserOperator', bl_idname 'wm.session_view_snap' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'SessionSnapTimeOperator', bl_idname 'wm.session_timeline_snap' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'SessionPropertyRightOperator', bl_idname 'wm.session_datablock_owner_set' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'SessionApply', bl_idname 'wm.session_datablock_revert' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'SessionCommit', bl_idname 'wm.session_datablock_commit' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'SessionToggleLiveSync', bl_idname 'wm.session_toggle_live_sync' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'SessionKickOperator', bl_idname 'wm.session_user_kick' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'SessionInitOperator', bl_idname 'wm.session_init' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'SessionClearCache', bl_idname 'wm.session_cache_clear' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'SessionNotifyOperator', bl_idname 'wm.session_notify_user' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'SessionSaveBackupOperator', bl_idname 'wm.session_save' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'SessionLoadSaveOperator', bl_idname 'wm.session_load' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'SESSION_PT_ImportUser', bl_idname 'SESSION_PT_ImportUser' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'SessionStopAutoSaveOperator', bl_idname 'wm.session_stop_autosave' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'SessionPurgeOperator', bl_idname 'wm.session_clear_orphan_data' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'SessionPresetServerAdd', bl_idname 'wm.session_save_server_preset' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'SessionPresetServerEdit', bl_idname 'wm.session_server_preset_edit' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'SessionPresetServerRemove', bl_idname 'wm.session_server_preset_remove' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'RefreshServerStatus', bl_idname 'wm.session_server_status' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'GetDoc', bl_idname 'wm.session_open_documentation' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'FirstLaunch', bl_idname 'wm.session_firstlaunch_verify' has been registered before, unregistering previous
+register_class(...):
+Info: Registering uilist class: 'SESSION_UL_users', bl_idname 'SESSION_UL_users' has been registered before, unregistering previous
+register_class(...):
+Info: Registering uilist class: 'SESSION_UL_network', bl_idname 'SESSION_UL_network' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'SESSION_PT_settings', bl_idname 'MULTIUSER_SETTINGS_PT_panel' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'SESSION_PT_host_settings', bl_idname 'MULTIUSER_SETTINGS_HOST_PT_panel' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'SESSION_PT_advanced_settings', bl_idname 'MULTIUSER_SETTINGS_REPLICATION_PT_panel' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'SESSION_PT_user', bl_idname 'MULTIUSER_USER_PT_panel' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'SESSION_PT_sync', bl_idname 'MULTIUSER_SYNC_PT_panel' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'SESSION_PT_repository', bl_idname 'MULTIUSER_PROPERTIES_PT_panel' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'VIEW3D_PT_overlay_session', bl_idname 'VIEW3D_PT_overlay_session' has been registered before, unregistering previous
+
+=== Addon registration ===
+  ok   - WindowManager.session exists
+  ok   - global_live_sync property registered
+  ok   - pose_live_sync property registered
+  ok   - clients property still registered (not clobbered)
+  ok   - wm.session_toggle_live_sync operator registered
+  ok   - wm.session_datablock_commit operator still registered
+  ok   - global_live_sync defaults to off
+  ok   - pose_live_sync defaults to on
+01:58:55 CLIENT INFO     Live Sync: broadcasting on port 62411
+01:58:55 CLIENT INFO     Live Sync: connected to 127.0.0.1:62411
+01:58:55 CLIENT INFO     Live Sync: receiver stopped
+01:58:55 CLIENT INFO     Live Sync: broadcaster stopped
+01:58:55 CLIENT INFO     Live Sync: keying 'Bone' in QUATERNION mode -> rotation_quaternion (3 channel group(s) at 
+frame 30)
+01:58:55 CLIENT INFO     Live Sync: keying 'Bone' in QUATERNION mode -> rotation_quaternion (3 channel group(s) at 
+frame 30)
+01:58:55 CLIENT INFO     Live Sync: keying 'Bone' in QUATERNION mode -> rotation_quaternion (3 channel group(s) at 
+frame 50)
+01:58:55 CLIENT INFO     Live Sync: ignoring start, armature does-not-exist not found locally
+01:58:55 CLIENT INFO     Live Sync: ignoring start, bone 'NoSuchBone' not in 'TestArmature'
+01:58:55 CLIENT INFO     Live Sync: 'TestArmature' has no keyable Action (action=False); driving 'Bone' directly
+01:58:55 CLIENT INFO     Live Sync: update arrived with no start for 'Bone' of 'TestArmature'; rebuilt the overlay at 
+frame 30
+01:58:55 CLIENT INFO     Live Sync: keying 'Bone' in QUATERNION mode -> rotation_quaternion (3 channel group(s) at 
+frame 30)
+01:58:55 CLIENT INFO     Live Sync: keying 'Bone' in QUATERNION mode -> rotation_quaternion (3 channel group(s) at 
+frame 38)
+01:58:55 CLIENT WARNING  Animation dep stranded-action is stranded in state 3; forcing it back to UP
+01:58:55 CLIENT INFO     Live Sync: armed guarded-uuid
+01:58:55 CLIENT INFO     Live Sync: disarmed guarded-uuid
+  ok   - shared_data.session.live_sync_nodes exists
+  ok   - live_sync_nodes is a dict
+  ok   - LiveSyncTimer defined
+
+=== Wire format ===
+  ok   - single message round-trips
+  ok   - batched messages decode
+  ok   - partial header yields nothing
+  ok   - split delivery reassembles
+
+=== Matrix serialization ===
+  ok   - serializes to 4 rows
+  ok   - each row has 4 components
+  ok   - matrix survives the round-trip
+  ok   - decompose recovers the translation
+
+=== TCP transport ===
+  ok   - viewer connects to the broadcaster
+  ok   - message is delivered intact
+  ok   - receiver reports disconnected after stop
+
+=== Temporary keyframe overlay ===
+  ok   - state moves to INTERACTING on start
+  ok   - temp keyframe written at frame 30
+  ok   - Y channel written
+  ok   - one temp keyframe added to the curve
+  ok   - pre-existing keyframe at frame 1 untouched
+  ok   - pre-existing keyframe at frame 50 untouched
+  ok   - second update rewrites the same keyframe
+  ok   - no duplicate keyframe created
+  ok   - old frame cleared
+  ok   - overlay relocated to the new frame
+  ok   - cancel removes the keyframe
+  ok   - curve back to its original 2 keyframes
+  ok   - state returns to IDLE after end
+  ok   - no orphaned edit tracking left behind
+  ok   - missing rotation/scale curves created
+  FAIL - curves we created are removed on confirm
+  FAIL - confirm leaves no orphan keyframe
+
+=== Overwriting an existing keyframe (Case A) ===
+  ok   - existing keyframe overwritten with the edit
+  ok   - overwrite did not add a point
+  ok   - cancel restores the original keyframe value
+  ok   - cancel restores the original handle
+
+=== Edge cases ===
+  ok   - unknown armature ignored without tracking
+  ok   - unknown bone ignored without tracking
+  ok   - an update after end does not resurrect the overlay
+  ok   - no overlay tracked after a rejected revival
+  ok   - no-Action armature driven directly
+  ok   - no-Action armature restored exactly
+
+=== Update without a start ===
+  ok   - an update with no start still opens the overlay
+  ok   - temp keyframe written from the revived overlay
+
+=== Heartbeat re-sends an unchanged pose ===
+  ok   - the first update is broadcast
+  ok   - an unchanged pose is not re-broadcast
+  ok   - a heartbeat re-broadcasts the unchanged pose
+  ok   - a heartbeat does not count as motion
+
+=== Client timeline is never altered ===
+  ok   - viewer frame_current untouched by an overlay
+  ok   - overlay is written at the Host's frame, not the viewer's
+  ok   - viewer frame_current untouched by a Host scrub
+  ok   - overlay followed the Host's scrub
+  ok   - no frame-follow helper exists on the applier
+
+=== Host streamer ===
+  ok   - streamer starts IDLE
+  ok   - no traffic while no transform is running
+  ok   - streamer stays IDLE
+  ok   - reset returns to IDLE
+
+=== Live Sync toggles follow the master toggle ===
+  ok   - is_host() is False by default
+  ok   - no interactive transform detected while idle
+  ok   - streamer uses the shared transform predicate
+  ok   - a selected-but-not-dragged bone does not suppress porcelain
+  ok   - pose_stream_active() is True only during a real drag
+  ok   - toggle operator stays pollable with the master toggle off
+  ok   - toggle operator stays pollable with the master toggle on
+  ok   - Host with Live Sync on draws the armed toggle
+  ok   - Host armed toggle carries a depress state
+  ok   - Host with Live Sync off draws the vanilla commit button
+  ok   - Host vanilla button is not a toggle
+  ok   - viewer with Live Sync on draws the armed toggle
+  ok   - viewer armed toggle carries a depress state
+  ok   - viewer with Live Sync off draws the vanilla commit button
+  ok   - viewer vanilla button is not a toggle
+
+=== Failed apply leaves no stale marker ===
+  ok   - a failed apply leaves no marker behind
+  ok   - retrying a failed apply does not accumulate markers
+
+=== Armed push reaches the Action dependency ===
+  ok   - owned Action dependency committed
+  ok   - owned Action dependency published
+  ok   - common-owned Action dependency published
+  ok   - Action owned by another user is left alone
+  ok   - non-Action dependencies are left alone
+  ok   - the node itself is not re-published by the helper
+  ok   - only a genuinely stranded Action is force-pushed
+  ok   - committable Actions push as deltas, not full payloads
+
+=== Action delta detects a moved keyframe ===
+  ok   - test scene exposes a location curve
+  ok   - moving a keyframe produces a non-empty delta
+
+=== Action delta chain round-trip ===
+  ok   - test scene exposes a location curve
+  ok   - inserting a keyframe at frame 75 produces a delta
+  ok   - sender node.data matches a fresh dump after the patch at 75
+  ok   - receiver matches a fresh dump after the insert at 75
+  ok   - inserting a keyframe at frame 90 produces a delta
+  ok   - sender node.data matches a fresh dump after the patch at 90
+  ok   - receiver matches a fresh dump after the insert at 90
+
+=== Action delta round-trip: move and delete ===
+  ok   - test scene exposes a location curve
+  ok   - move a keyframe: produces a non-empty delta
+  ok   - move a keyframe: sender node.data matches a fresh dump after patch
+  ok   - move a keyframe: receiver matches a fresh dump after patch
+  ok   - delete a keyframe: produces a non-empty delta
+  ok   - delete a keyframe: sender node.data matches a fresh dump after patch
+  ok   - delete a keyframe: receiver matches a fresh dump after patch
+
+=== Publish rights on COMMON nodes ===
+  ok   - the Host may publish a node it owns
+  ok   - a viewer may not publish, not even a node it owns
+  ok   - the Host may publish a COMMON node
+  ok   - a viewer may not publish a COMMON node
+  ok   - another peer's node is not publishable, not even by the Host
+  ok   - bl_check_common types are publishable by the Host
+  ok   - bl_check_common types are not publishable by a viewer
+  ok   - a missing node is never publishable
+
+=== Host-only explicit publish guards (AC-F1-1..6) ===
+  ok   - AC-F1-1: Host may publish an owned node
+01:58:55 CLIENT INFO     Live Sync: keying 'Bone' in XYZ mode -> rotation_euler (3 channel group(s) at frame 30)
+  ok   - AC-F1-1: allowed Host publish emits no warning
+  ok   - AC-F1-1: Client may not publish
+  ok   - AC-F1-1: denied Client publish emits a WARNING
+  ok   - AC-F1-1: missing node is not publishable
+  ok   - AC-F1-1: missing node emits a WARNING
+01:58:55 CLIENT INFO     Live Sync: keying 'Bone' in QUATERNION mode -> rotation_quaternion (3 channel group(s) at 
+frame 30)
+  ok   - AC-F1-2: Client commit returns CANCELLED
+  ok   - AC-F1-2: Client commit emits a WARNING
+  ok   - AC-F1-2: Client remove returns CANCELLED
+  ok   - AC-F1-2: Client remove emits a WARNING
+  ok   - AC-F1-2: Client rights invoke returns CANCELLED
+  ok   - AC-F1-2: Client rights invoke emits a WARNING
+01:58:55 CLIENT INFO     Live Sync: dropping 1 overlay(s) without restoring them: test Action reload
+  ok   - AC-F1-2: Client rights execute returns CANCELLED
+  ok   - AC-F1-2: Client rights execute emits a WARNING
+  ok   - AC-F1-2: Client toggle arm returns CANCELLED
+  ok   - AC-F1-2: Client toggle arm emits a WARNING
+  ok   - AC-F1-2: Client explicit routes emit zero porcelain calls
+  ok   - AC-F1-2: Client rights dialog does not open
+  ok   - AC-F1-3: Host commit still commits and force-pushes
+  ok   - AC-F1-3: Host remove still calls porcelain.rm
+  ok   - AC-F1-3: Host rights invoke still opens the dialog
+  ok   - AC-F1-3: Host rights execute still unlocks for COMMON
+  ok   - AC-F1-3: Host rights execute still locks for a named client
+  ok   - AC-F1-3: Host toggle arm still finishes
+  ok   - AC-F1-3: Host toggle arm still commits and force-pushes
+  ok   - AC-F1-3: Host toggle arm still marks the node armed
+  ok   - AC-F1-4: SessionCommit.poll stays True
+  ok   - AC-F1-4: SessionPropertyRemoveOperator.poll stays True
+  ok   - AC-F1-4: SessionPropertyRightOperator.poll stays True
+  ok   - AC-F1-4: SessionToggleLiveSync.poll stays True
+  ok   - AC-F1-6: Client can disarm an armed toggle
+  ok   - AC-F1-6: disarming removes the local armed marker
+  ok   - AC-F1-6: Client disarming publishes nothing and warns nothing
+  ok   - AC-F1-5: Live Sync on draws the same operator for Host and Client
+  ok   - AC-F1-5: Live Sync off draws the same operator for Host and Client
+
+=== Action reload reuses slots and prunes ===
+  ok   - the reload keeps exactly one slot
+  ok   - the slot was reused rather than recreated (identifier survives)
+  ok   - a curve the dump does not carry is pruned
+  ok   - the reload preserved the dumped keyframes exactly
+  ok   - a dumped curve is still present after reload
+  ok   - the curve keeps the FCurveGroup the dump recorded
+
+=== Modifier object refs survive a reload ===
+  ok   - the Armature modifier was dumped
+  ok   - the modifier exists after the reload
+  ok   - the Armature modifier kept its target object
+  ok   - a non-Armature object reference is resolved too
+
+=== Multi-turn rotation is preserved ===
+  ok   - rotation_euler channel was keyed
+  ok   - 270 degrees is keyed as 270, not normalised to -90
+  ok   - the keyed value is not the matrix-decomposed one
+  ok   - a matrix-only payload still keys the overlay
+
+=== Invalidate overlays without restoring ===
+  ok   - the overlay wrote its temporary keyframe
+  ok   - invalidate drops the overlay bookkeeping
+  ok   - invalidate returns the applier to idle
+  ok   - invalidate leaves the applied curves untouched instead of restoring
+
+=== Unregister ===
+  ok   - addon unregistered cleanly
+
+164/166 checks passed
+Failed checks:
+  - curves we created are removed on confirm
+  - confirm leaves no orphan keyframe
+RESULT: FAIL
+Traceback (most recent call last):
+  File "C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\modules\addon_utils.py", line 594, in disable
+    mod.unregister()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\rigify\__init__.py", line 706, in 
+unregister
+    clear_rigify_parameters()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\rigify\__init__.py", line 565, in 
+clear_rigify_parameters
+    delattr(RigifyParameters, name)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: type object 'RigifyParameters' has no attribute 'content'
+Traceback (most recent call last):
+  File "C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\modules\addon_utils.py", line 594, in disable
+    mod.unregister()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\israe\AppData\Roaming\Blender Foundation\Blender\5.2\scripts\addons\BlenderGPT-main\__init__.py", 
+line 299, in unregister
+    bpy.utils.register_class(GPT4_OT_ShowCode)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+ValueError: register_class(...): already registered as a subclass 'GPT4_OT_ShowCode'
+Traceback (most recent call last):
+  File "C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\modules\addon_utils.py", line 594, in disable
+    mod.unregister()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\israe\AppData\Roaming\Blender 
+Foundation\Blender\5.2\extensions\user_default\true_level_playblast\__init__.py", line 66, in unregister
+    ui.unregister()
+    ~~~~~~~~~~~~~^^
+  File "C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\modules\bpy\utils\__init__.py", line 1017, in 
+unregister
+    unregister_class(cls)
+    ~~~~~~~~~~~~~~~~^^^^^
+RuntimeError: unregister_class(...):, missing bl_rna attribute from '_RNAMeta' instance (may not be registered)
+Exception in module unregister(): 'C:\\Program Files\\Blender Foundation\\Blender 5.2\\5.2\\scripts\\addons_core\\rigify\\__init__.py'
+Exception in module unregister(): 'C:\\Users\\israe\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\BlenderGPT-main\\__init__.py'
+Chat Companion Unregistered.
+Wiggle Bones unregistered
+Exception in module unregister(): 'C:\\Users\\israe\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\extensions\\user_default\\true_level_playblast\\__init__.py'
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

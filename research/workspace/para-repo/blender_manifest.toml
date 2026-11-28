@@ -1,0 +1,35 @@
+schema_version = "1.0.0"
+id = "true_level_playblast"
+name = "True Level: Playblast"
+version = "1.0.0"
+tagline = "Zero-render live playblast. Animate while it plays."
+maintainer = "Soilent"
+blender_version_min = "4.5.0"
+license = ["SPDX:GPL-3.0-or-later"]
+type = "add-on"
+platforms = ["windows-x64", "macos-x64", "macos-arm64", "linux-x64"]
+wheels = [
+   "./wheels/orderly_set-5.2.3-py3-none-any.whl",
+   "./wheels/deepdiff-8.1.1-py3-none-any.whl",
+   "./wheels/replication-0.10.3-py3-none-any.whl",
+]
+
+[permissions]
+network = "Need to sync scene data to server"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  ".*",
+  "*.zip",
+  "cache/",
+  "venv/",
+  "tests/",
+  "docs/",
+  "replication/",
+  "deepdiff/",
+  "orderly_set/",
+  "*.md",
+  "*.MD",
+  "*.txt",
+]
